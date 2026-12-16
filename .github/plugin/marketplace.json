@@ -1,0 +1,17 @@
+{
+  "name": "deltares",
+  "owner": { "name": "Deltares", "url": "https://github.com/Deltares-research" },
+  "description": "GitHub Copilot CLI plugins from Deltares.",
+  "plugins": [
+    {
+      "name": "infra",
+      "description": "Skills for querying Deltares services (Jira, Sigrid, TeamCity, wiki).",
+      "source": { "source": "github", "repo": "Deltares-research/Infra-Skills" }
+    },
+    {
+      "name": "delft3d",
+      "description": "Skills for Delft3D-FM model interpretation and post-processing.",
+      "source": { "source": "github", "repo": "Deltares-research/LLM4FM" }
+    }
+  ]
+}
