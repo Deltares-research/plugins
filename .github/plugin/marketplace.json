@@ -12,6 +12,11 @@
       "name": "delft3d",
       "description": "Skills for Delft3D-FM model interpretation and post-processing.",
       "source": { "source": "github", "repo": "Deltares-research/LLM4FM" }
+    },
+    {
+      "name": "python",
+      "description": "Skills for Python development at Deltares.",
+      "source": { "source": "github", "repo": "Deltares-research/Python-Skills" }
     }
   ]
 }
